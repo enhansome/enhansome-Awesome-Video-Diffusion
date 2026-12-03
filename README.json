@@ -15,11 +15,11 @@
             "id": 498011141,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T23:24:07Z",
-            "open_issues": 1656,
+            "last_commit": "2026-12-03T05:35:39Z",
+            "open_issues": 1665,
             "owner": "huggingface",
             "repo": "diffusers",
-            "stars": 34994,
+            "stars": 35005,
             "topics": [
               "deep-learning",
               "diffusion",
@@ -53,10 +53,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-04-09T01:52:40Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "hpcaitech",
             "repo": "Open-Sora",
-            "stars": 29974,
+            "stars": 29979,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -77,7 +77,7 @@
             "open_issues": 337,
             "owner": "Stability-AI",
             "repo": "generative-models",
-            "stars": 27350,
+            "stars": 27351,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -95,10 +95,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-03-05T09:38:07Z",
-            "open_issues": 394,
+            "open_issues": 395,
             "owner": "Wan-Video",
             "repo": "Wan2.1",
-            "stars": 17540,
+            "stars": 17552,
             "topics": [
               "aigc",
               "videogeneration"
@@ -119,10 +119,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-12-01T09:51:43Z",
-            "open_issues": 579,
+            "open_issues": 580,
             "owner": "modelscope",
             "repo": "DiffSynth-Studio",
-            "stars": 13455,
+            "stars": 13463,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -143,7 +143,7 @@
             "open_issues": 188,
             "owner": "Tencent-Hunyuan",
             "repo": "HunyuanVideo",
-            "stars": 12859,
+            "stars": 12868,
             "topics": [
               "diffusion-models",
               "diffusion-transformer",
@@ -164,11 +164,11 @@
             "id": 910176789,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-11-19T05:20:52Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-03T06:10:59Z",
+            "open_issues": 16,
             "owner": "NVIDIA",
             "repo": "cosmos",
-            "stars": 12513,
+            "stars": 12526,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -189,7 +189,7 @@
             "open_issues": 268,
             "owner": "PKU-YuanGroup",
             "repo": "Open-Sora-Plan",
-            "stars": 12202,
+            "stars": 12201,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -210,7 +210,7 @@
             "open_issues": 110,
             "owner": "Lightricks",
             "repo": "LTX-Video",
-            "stars": 11572,
+            "stars": 11588,
             "topics": [
               "diffusion-models",
               "dit",
@@ -235,10 +235,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T07:03:22Z",
-            "open_issues": 26,
+            "open_issues": 25,
             "owner": "modelscope",
             "repo": "modelscope",
-            "stars": 9237,
+            "stars": 9241,
             "topics": [
               "cv",
               "deep-learning",
@@ -265,10 +265,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-01-29T05:21:27Z",
-            "open_issues": 407,
+            "open_issues": 409,
             "owner": "SkyworkAI",
             "repo": "SkyReels-V2",
-            "stars": 7858,
+            "stars": 7857,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -289,7 +289,7 @@
             "open_issues": 77,
             "owner": "AILab-CVC",
             "repo": "VideoCrafter",
-            "stars": 5121,
+            "stars": 5122,
             "topics": [
               "image-to-video",
               "text-to-video",
@@ -310,11 +310,11 @@
             "id": 877649153,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T02:25:44Z",
-            "open_issues": 141,
+            "last_commit": "2026-12-03T07:46:51Z",
+            "open_issues": 145,
             "owner": "hao-ai-lab",
             "repo": "FastVideo",
-            "stars": 4866,
+            "stars": 4869,
             "topics": [
               "diffusers",
               "diffusion-models",
@@ -342,7 +342,7 @@
             "open_issues": 63,
             "owner": "genmoai",
             "repo": "mochi",
-            "stars": 3771,
+            "stars": 3772,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -406,10 +406,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-12-02T03:07:00Z",
-            "open_issues": 222,
+            "open_issues": 219,
             "owner": "ModelTC",
             "repo": "LightX2V",
-            "stars": 3043,
+            "stars": 3048,
             "topics": [
               "auto-regressive-diffusion-model",
               "diffusion-models",
@@ -510,7 +510,7 @@
             "open_issues": 0,
             "owner": "wladradchenko",
             "repo": "wunjo.wladradchenko.ru",
-            "stars": 1192,
+            "stars": 1193,
             "topics": [
               "controlnet",
               "deepfake",
@@ -1237,7 +1237,7 @@
             "open_issues": 337,
             "owner": "Stability-AI",
             "repo": "generative-models",
-            "stars": 27350,
+            "stars": 27351,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -1258,7 +1258,7 @@
             "open_issues": 499,
             "owner": "lllyasviel",
             "repo": "FramePack",
-            "stars": 17411,
+            "stars": 17413,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -1279,7 +1279,7 @@
             "open_issues": 117,
             "owner": "zai-org",
             "repo": "CogVideo",
-            "stars": 13240,
+            "stars": 13246,
             "topics": [
               "cogvideox",
               "image-to-video",
@@ -1328,7 +1328,7 @@
             "open_issues": 109,
             "owner": "magic-research",
             "repo": "magic-animate",
-            "stars": 10888,
+            "stars": 10889,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -1346,10 +1346,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-01-29T05:21:27Z",
-            "open_issues": 407,
+            "open_issues": 409,
             "owner": "SkyworkAI",
             "repo": "SkyReels-V2",
-            "stars": 7858,
+            "stars": 7857,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -1391,7 +1391,7 @@
             "open_issues": 77,
             "owner": "AILab-CVC",
             "repo": "VideoCrafter",
-            "stars": 5121,
+            "stars": 5122,
             "topics": [
               "image-to-video",
               "text-to-video",
@@ -1416,7 +1416,7 @@
             "open_issues": 37,
             "owner": "showlab",
             "repo": "Tune-A-Video",
-            "stars": 4351,
+            "stars": 4350,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -1437,7 +1437,7 @@
             "open_issues": 51,
             "owner": "Picsart-AI-Research",
             "repo": "Text2Video-Zero",
-            "stars": 4251,
+            "stars": 4250,
             "topics": [
               "video-editing",
               "video-generation"
@@ -1461,7 +1461,7 @@
             "open_issues": 61,
             "owner": "ali-vilab",
             "repo": "VACE",
-            "stars": 4081,
+            "stars": 4084,
             "topics": [
               "video-editing",
               "video-generation"
@@ -1485,7 +1485,7 @@
             "open_issues": 49,
             "owner": "SandAI-org",
             "repo": "MAGI-1",
-            "stars": 3836,
+            "stars": 3840,
             "topics": [
               "autoregressive",
               "diffusion-models",
@@ -1510,7 +1510,7 @@
             "open_issues": 117,
             "owner": "ali-vilab",
             "repo": "VGen",
-            "stars": 3149,
+            "stars": 3148,
             "topics": [
               "diffusion-models",
               "video-synthesis"
@@ -1534,7 +1534,7 @@
             "open_issues": 117,
             "owner": "ali-vilab",
             "repo": "VGen",
-            "stars": 3149,
+            "stars": 3148,
             "topics": [
               "diffusion-models",
               "video-synthesis"
@@ -1558,7 +1558,7 @@
             "open_issues": 117,
             "owner": "ali-vilab",
             "repo": "VGen",
-            "stars": 3149,
+            "stars": 3148,
             "topics": [
               "diffusion-models",
               "video-synthesis"
@@ -1582,7 +1582,7 @@
             "open_issues": 92,
             "owner": "Doubiiu",
             "repo": "DynamiCrafter",
-            "stars": 3005,
+            "stars": 3007,
             "topics": [
               "image-animation",
               "image-to-video",
@@ -1631,7 +1631,7 @@
             "open_issues": 149,
             "owner": "OpenGVLab",
             "repo": "InternVideo",
-            "stars": 2422,
+            "stars": 2424,
             "topics": [
               "action-recognition",
               "benchmark",
@@ -1745,7 +1745,7 @@
             "open_issues": 27,
             "owner": "NUS-HPC-AI-Lab",
             "repo": "VideoSys",
-            "stars": 2027,
+            "stars": 2026,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -1878,7 +1878,7 @@
             "open_issues": 13,
             "owner": "mayuelala",
             "repo": "FollowYourPose",
-            "stars": 1358,
+            "stars": 1357,
             "topics": [
               "aaai-2024",
               "aigc",
@@ -1931,11 +1931,11 @@
             "id": 1144211118,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T17:02:46Z",
+            "last_commit": "2026-12-02T22:25:53Z",
             "open_issues": 35,
             "owner": "OpenMOSS",
             "repo": "MOVA",
-            "stars": 1153,
+            "stars": 1154,
             "topics": [
               "audio-generation",
               "diffusion-models",
@@ -2039,7 +2039,7 @@
             "open_issues": 36,
             "owner": "thu-ml",
             "repo": "Causal-Forcing",
-            "stars": 1041,
+            "stars": 1042,
             "topics": [
               "auto-regressive-diffusion-model",
               "autoregressive-models",
@@ -2667,7 +2667,7 @@
             "open_issues": 17,
             "owner": "researchmm",
             "repo": "MM-Diffusion",
-            "stars": 455,
+            "stars": 454,
             "topics": [
               "audio-generation",
               "content-creation",
@@ -4004,7 +4004,7 @@
             "id": 963758448,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-09-04T05:04:55Z",
+            "last_commit": "2026-12-02T14:12:51Z",
             "open_issues": 0,
             "owner": "shim0114",
             "repo": "T2V-Diffusion-Search",
@@ -4366,10 +4366,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-06-01T17:25:09Z",
-            "open_issues": 293,
+            "open_issues": 294,
             "owner": "KlingAIResearch",
             "repo": "LivePortrait",
-            "stars": 19649,
+            "stars": 19665,
             "topics": [
               "face-animation",
               "image-animation",
@@ -4395,7 +4395,7 @@
             "open_issues": 83,
             "owner": "HumanAIGC",
             "repo": "AnimateAnyone",
-            "stars": 14782,
+            "stars": 14783,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -4441,7 +4441,7 @@
             "open_issues": 72,
             "owner": "KlingAIResearch",
             "repo": "ReCamMaster",
-            "stars": 1911,
+            "stars": 1912,
             "topics": [
               "4d",
               "aigc",
@@ -4510,7 +4510,7 @@
             "open_issues": 33,
             "owner": "nv-tlabs",
             "repo": "GEN3C",
-            "stars": 1464,
+            "stars": 1465,
             "topics": [
               "3d-graphics",
               "camera-control",
@@ -4666,7 +4666,7 @@
             "open_issues": 152,
             "owner": "PaddlePaddle",
             "repo": "PaddleMIX",
-            "stars": 721,
+            "stars": 720,
             "topics": [
               "aigc",
               "clip",
@@ -5091,7 +5091,7 @@
             "open_issues": 7,
             "owner": "quanhaol",
             "repo": "MagicMotion",
-            "stars": 192,
+            "stars": 193,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -5611,7 +5611,7 @@
             "open_issues": 0,
             "owner": "CVG-Bonn",
             "repo": "EgoControl",
-            "stars": 31,
+            "stars": 32,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -5820,7 +5820,7 @@
             "open_issues": 41,
             "owner": "Phantom-video",
             "repo": "Phantom",
-            "stars": 1536,
+            "stars": 1537,
             "topics": [
               "aigc",
               "consistency-models",
@@ -5846,7 +5846,7 @@
             "open_issues": 37,
             "owner": "Tencent-Hunyuan",
             "repo": "HunyuanCustom",
-            "stars": 1233,
+            "stars": 1234,
             "topics": [
               "audio-driven",
               "diffusion-models",
@@ -6006,7 +6006,7 @@
             "open_issues": 117,
             "owner": "ali-vilab",
             "repo": "VGen",
-            "stars": 3149,
+            "stars": 3148,
             "topics": [
               "diffusion-models",
               "video-synthesis"
@@ -6072,7 +6072,7 @@
             "open_issues": 28,
             "owner": "Eyeline-Labs",
             "repo": "Go-with-the-Flow",
-            "stars": 1102,
+            "stars": 1103,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -6121,7 +6121,7 @@
             "open_issues": 4,
             "owner": "LPengYang",
             "repo": "MotionClone",
-            "stars": 652,
+            "stars": 657,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -6542,7 +6542,7 @@
             "open_issues": 25,
             "owner": "HKUDS",
             "repo": "VideoRAG",
-            "stars": 3536,
+            "stars": 3537,
             "topics": [
               "large-language-models",
               "llms",
@@ -6618,7 +6618,7 @@
             "open_issues": 33,
             "owner": "ali-vilab",
             "repo": "In-Context-LoRA",
-            "stars": 2073,
+            "stars": 2074,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -6799,7 +6799,7 @@
             "open_issues": 9,
             "owner": "donahowe",
             "repo": "AutoStudio",
-            "stars": 453,
+            "stars": 451,
             "topics": [
               "image-generation",
               "multi-turn-dialogue",
@@ -7037,7 +7037,7 @@
             "open_issues": 1,
             "owner": "showlab",
             "repo": "MovieBench",
-            "stars": 104,
+            "stars": 105,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -7342,7 +7342,7 @@
             "open_issues": 48,
             "owner": "Drexubery",
             "repo": "ViewCrafter",
-            "stars": 1619,
+            "stars": 1620,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -7877,7 +7877,7 @@
             "open_issues": 11,
             "owner": "zibojia",
             "repo": "MiniMax-Remover",
-            "stars": 628,
+            "stars": 629,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -8076,7 +8076,7 @@
             "open_issues": 15,
             "owner": "showlab",
             "repo": "Kiwi-Edit",
-            "stars": 335,
+            "stars": 336,
             "topics": [
               "video-editing",
               "video-generation"
@@ -8659,7 +8659,7 @@
             "open_issues": 2,
             "owner": "RyannDaGreat",
             "repo": "MotionV2V",
-            "stars": 61,
+            "stars": 62,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -8912,7 +8912,7 @@
             "open_issues": 69,
             "owner": "GuyTevet",
             "repo": "motion-diffusion-model",
-            "stars": 4159,
+            "stars": 4160,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -9433,11 +9433,11 @@
             "id": 839428333,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T18:59:28Z",
-            "open_issues": 89,
+            "last_commit": "2026-12-02T21:43:44Z",
+            "open_issues": 82,
             "owner": "huggingface",
             "repo": "speech-to-speech",
-            "stars": 13879,
+            "stars": 13935,
             "topics": [
               "ai",
               "assistant",
@@ -9468,7 +9468,7 @@
             "open_issues": 40,
             "owner": "gpt-omni",
             "repo": "mini-omni",
-            "stars": 3588,
+            "stars": 3586,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -9489,7 +9489,7 @@
             "open_issues": 13,
             "owner": "hkchengrex",
             "repo": "MMAudio",
-            "stars": 2353,
+            "stars": 2355,
             "topics": [
               "audio",
               "audio-synthesis",
@@ -9548,7 +9548,7 @@
             "open_issues": 3,
             "owner": "ariesssxu",
             "repo": "vta-ldm",
-            "stars": 61,
+            "stars": 60,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -9789,7 +9789,7 @@
             "open_issues": 21,
             "owner": "memoavatar",
             "repo": "memo",
-            "stars": 1072,
+            "stars": 1071,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -9881,7 +9881,7 @@
             "open_issues": 17,
             "owner": "antonibigata",
             "repo": "keysync",
-            "stars": 408,
+            "stars": 409,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -9948,7 +9948,7 @@
             "open_issues": 5,
             "owner": "evonneng",
             "repo": "learning2listen",
-            "stars": 130,
+            "stars": 131,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -10280,7 +10280,7 @@
             "open_issues": 337,
             "owner": "Stability-AI",
             "repo": "generative-models",
-            "stars": 27350,
+            "stars": 27351,
             "topics": []
           },
           "first_seen": "2026-08-28T18:52:45.526Z"
@@ -10953,7 +10953,7 @@
             "open_issues": 19,
             "owner": "StonyBrookNLP",
             "repo": "appworld",
-            "stars": 568,
+            "stars": 569,
             "topics": [
               "acl-2024",
               "ai-agents",
@@ -11431,7 +11431,7 @@
             "open_issues": 0,
             "owner": "showlab",
             "repo": "Code2Video",
-            "stars": 2470,
+            "stars": 2482,
             "topics": [
               "coding",
               "education",
@@ -11467,7 +11467,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:15:12.797Z",
+    "last_updated": "2026-12-03T07:57:42.550Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of recent diffusion models for video generation, editing, and various other applications.",
@@ -11476,10 +11476,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-12-01T11:50:17Z",
-      "open_issues": 13,
+      "open_issues": 14,
       "owner": "showlab",
       "repo": "Awesome-Video-Diffusion",
-      "stars": 5855,
+      "stars": 5857,
       "topics": [
         "awesome",
         "diffusion-models",
